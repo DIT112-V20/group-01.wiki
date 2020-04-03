@@ -1,4 +1,5 @@
 FR:
+
 -The system shall allow the user to connect their device to the vehicle via Bluetooth.
 -The system should be able to maintain Bluetooth connectivity as long as the user wants.
 
