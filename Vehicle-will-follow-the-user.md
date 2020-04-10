@@ -1,1 +1,0 @@
-FR: the system should be able to call the car so that it follows the user’s device.
