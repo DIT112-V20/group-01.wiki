@@ -70,6 +70,10 @@ Download the [package](https://github.com/DIT112-V20/group-01/archive/master.zip
 * Upload the application on your device using [Andriod Studio](https://developer.android.com/training/basics/firstapp/running-app)
 
 # User Manual
+1. Open the CarController application
+2. You're now in the Welcome screen, You have two options to operate, manual and auto.
+3. Tap on manual if you wish to control the car manually, you have now 4 buttons to control the direction of the car and a speed SeekBar to adjust the speed of the car.
+4. Tap on auto and you're now in the autonomous driving screen, if you wish to start the autonomous driving mode press the "off" button to change the state from off to on and the car will start the run, click on the same button once you want the car to stop.
 
 # Team
 * Karam Khatib guskarkh@student.gu.se
