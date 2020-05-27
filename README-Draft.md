@@ -1,6 +1,6 @@
 [1. Project Overview](https://github.com/DIT112-V20/group-01#1)
 
-[6. Team](https://github.com/DIT112-V20/group-01/wiki/README-Draft#6)
+[6. Team](https://github.com/DIT112-V20/group-01/wiki/README-Draft#team)
 
 # **Project Overview**
 ## What is the idea of our project?
