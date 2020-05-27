@@ -70,6 +70,8 @@ Download the [package](https://github.com/DIT112-V20/group-01/archive/master.zip
 * Upload the application on your device using [Andriod Studio](https://developer.android.com/training/basics/firstapp/running-app)
 
 # User Manual
+![Welcome Screen](https://ibb.co/QN50Z1x)
+
 1. Open the CarController application
 2. You're now in the Welcome screen, You have two options to operate, manual and auto.
 3. Tap on manual if you wish to control the car manually, you have now 4 buttons to control the direction of the car and a speed SeekBar to adjust the speed of the car.
