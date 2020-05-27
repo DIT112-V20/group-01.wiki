@@ -1,7 +1,26 @@
-[1. Project Overview](https://github.com/DIT112-V20/group-01#1)
+[1. Project Overview](https://github.com/DIT112-V20/group-01#project-overview)
+* [what it the idea of our project?](https://github.com/DIT112-V20/group-01#what-is-the-idea-of-our-project)
+* [Why will we make it?](https://github.com/DIT112-V20/group-01#why-will-we-make-it)
+* [How are we going to make it?](https://github.com/DIT112-V20/group-01#how-are-we-going-to-make-it)
 
-[6. Team](https://github.com/DIT112-V20/group-01/wiki/README-Draft#team)
+[2. Features](https://github.com/DIT112-V20/group-01#features)
+* [Obstacle Avoidance](https://github.com/DIT112-V20/group-01#obstacle-avoidance)
+* [Manual Control](https://github.com/DIT112-V20/group-01#manual-control)
+* [Autonomous Driving](https://github.com/DIT112-V20/group-01#autonomous-driving)
+* [Covered Distance Odometer](https://github.com/DIT112-V20/group-01#covered-distance-odometer)
 
+[3. Resources](https://github.com/DIT112-V20/group-01#resources)
+* [Software](https://github.com/DIT112-V20/group-01#software)
+* [Hardware](https://github.com/DIT112-V20/group-01#hardware)
+
+[4. Installation](https://github.com/DIT112-V20/group-01#installation)
+* [Import the code](https://github.com/DIT112-V20/group-01#import-the-code)
+* [Setup the car](https://github.com/DIT112-V20/group-01#setup-the-car)
+* [Setup the app](https://github.com/DIT112-V20/group-01#setup-the-app)
+
+[5. User Manual](https://github.com/DIT112-V20/group-01#user-manual)
+
+[6. Team](https://github.com/DIT112-V20/group-01#team)
 # **Project Overview**
 ## What is the idea of our project?
 Our main idea of the project is a car with capabilities of autonomously driving and detecting obstacles around.
@@ -24,7 +43,7 @@ In the manual control screen, there are four direction buttons (Forward, backwar
 ## Autonomous Driving
 Using the mobile application, the user will have the choice to activate the Autonomous Driving mode.
 In the autonomous driving screen, when the user presses the "on" button, the car starts moving  forward until it detects an obstacle, it will  then stop, change its direction, and keep moving until the user presses the "off" button.
-## Displaying Covered Distance 
+## Covered Distance Odometer
 In Autonomous Driving mode, once the car stops, the application will display to the users the distance driven by the car. 
 
 # Resources
