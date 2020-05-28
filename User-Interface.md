@@ -16,7 +16,7 @@
 
 **3.** The interface shall allow user to start and stop the Autonomous Driving mode by pressing on and off buttons.
 
-**4.** The interface shall display to the user the distance covered by the car after the autonomous driving is off.
+**4.** The interface shall display to the user the distance covered by the car after the autonomous driving mode is off.
  
 
 **NFR:**
