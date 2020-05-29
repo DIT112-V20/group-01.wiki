@@ -14,7 +14,7 @@
 
  2.5. The interface shall allow the user to choose the speed of the car by increasing and decreasing the speed in speed SeekBar.
 
-**3.** The interface shall allow user to start and stop the Autonomous Driving mode by pressing on and off buttons.
+**3.** The interface shall allow user to start and stop the Autonomous Driving mode by pressing start/stop buttons.
 
 **4.** The interface shall display to the user the distance covered by the car after the autonomous driving mode is off.
  
