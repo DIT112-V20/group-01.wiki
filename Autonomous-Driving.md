@@ -1,7 +1,7 @@
 **FR:**
 
 1. The system should offer the user the option to run the car autonomously.
-2. The car shall be able the self-drive forward when it receives a command from the user.
+2. The car shall be able to self-drive forward when it receives a command from the user.
 3. The car shall be able to detect objects within a range of 15 cm using the sensors.
 4. The car shall be able to stop when an obstacle is detected.
 5. The car shall be able to change its direction after detecting an obstacle and stopping.
